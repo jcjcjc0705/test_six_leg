@@ -68,9 +68,9 @@
   </link>
   <link name="arm_l_3_1">
     <inertial>
-      <origin rpy="0 0 0" xyz="0.136619 0.0614922 0.00240355" />
-      <mass value="2.722187" />
-      <inertia ixx="0.0157764" ixy="-0.0118926" ixz="0.000276817" iyy="0.031966" iyz="9.06802e-05" izz="0.0440828" />
+      <origin rpy="0 0 0" xyz="0.136601 0.0615213 0.00240875" />
+      <mass value="2.724292" />
+      <inertia ixx="0.0157828" ixy="-0.0118926" ixz="0.000278485" iyy="0.0319708" iyz="9.13121e-05" izz="0.0440909" />
     </inertial>
     <visual>
       <origin rpy="0 0 0" xyz="-0.690838 -0.365044 5.62639e-08" />
@@ -88,9 +88,9 @@
   </link>
   <link name="gripper_l_1">
     <inertial>
-      <origin rpy="0 0 0" xyz="0.0351031 0.0149146 -9.65764e-05" />
-      <mass value="0.905659" />
-      <inertia ixx="0.00155117" ixy="-0.000547689" ixz="5.79679e-06" iyy="0.00231952" iyz="3.98833e-06" izz="0.00290647" />
+      <origin rpy="0 0 0" xyz="0.0349825 0.014747 -7.55127e-05" />
+      <mass value="0.903554" />
+      <inertia ixx="0.00153844" ixy="-0.000539358" ixz="3.05652e-06" iyy="0.00230841" iyz="2.34028e-06" izz="0.00288588" />
     </inertial>
     <visual>
       <origin rpy="0 0 0" xyz="-0.926478 -0.474925 5.62639e-08" />
@@ -348,9 +348,9 @@
   </link>
   <link name="arm_r_3_1">
     <inertial>
-      <origin rpy="0 0 0" xyz="0.136619 -0.0614922 0.00240355" />
-      <mass value="2.722187" />
-      <inertia ixx="0.0157764" ixy="0.0118926" ixz="0.000276817" iyy="0.031966" iyz="-9.06802e-05" izz="0.0440828" />
+      <origin rpy="0 0 0" xyz="0.136601 -0.0615213 0.00240875" />
+      <mass value="2.724292" />
+      <inertia ixx="0.0157828" ixy="0.0118926" ixz="0.000278485" iyy="0.0319708" iyz="-9.13121e-05" izz="0.0440909" />
     </inertial>
     <visual>
       <origin rpy="0 0 0" xyz="-0.690838 0.365044 5.62639e-08" />
@@ -368,9 +368,9 @@
   </link>
   <link name="gripper_r_1">
     <inertial>
-      <origin rpy="0 0 0" xyz="0.0351031 -0.0149146 -9.65764e-05" />
-      <mass value="0.905659" />
-      <inertia ixx="0.00155117" ixy="0.000547689" ixz="5.79679e-06" iyy="0.00231952" iyz="-3.98833e-06" izz="0.00290647" />
+      <origin rpy="0 0 0" xyz="0.0349825 -0.014747 -7.55127e-05" />
+      <mass value="0.903554" />
+      <inertia ixx="0.00153844" ixy="0.000539358" ixz="3.05652e-06" iyy="0.00230841" iyz="-2.34028e-06" izz="0.00288588" />
     </inertial>
     <visual>
       <origin rpy="0 0 0" xyz="-0.926478 0.474925 5.62639e-08" />
@@ -598,49 +598,49 @@
     <parent link="arm_l_1_1" />
     <child link="arm_l_2_1" />
     <axis xyz="0.422619 -0.906307 0" />
-    <limit upper="1.919862" lower="-1.919862" effort="166.2857" velocity="2.4435" />
+    <limit upper="1.483530" lower="-1.483530" effort="166.2857" velocity="2.4435" />
   </joint>
   <joint name="arm_l2_l3" type="revolute">
     <origin xyz="0.199388 0.092976 0" rpy="0 0 0" />
     <parent link="arm_l_2_1" />
     <child link="arm_l_3_1" />
     <axis xyz="0.422619 -0.906307 0" />
-    <limit upper="1.919862" lower="-1.919862" effort="166.2857" velocity="2.4435" />
+    <limit upper="1.396263" lower="-1.396263" effort="166.2857" velocity="2.4435" />
   </joint>
   <joint name="arm_l3_gripper_l" type="revolute">
     <origin xyz="0.23564 0.109881 0" rpy="0 0 0" />
     <parent link="arm_l_3_1" />
     <child link="gripper_l_1" />
     <axis xyz="0.422619 -0.906307 0" />
-    <limit upper="1.919862" lower="-3.141593" effort="3" velocity="12.5664" />
+    <limit upper="2.094395" lower="-2.094395" effort="3" velocity="12.5664" />
   </joint>
   <joint name="base_leg_lf" type="revolute">
     <origin xyz="0.1 0.341367 0" rpy="0 0 0" />
     <parent link="base_link" />
     <child link="leg_lf_1_1" />
     <axis xyz="0 0 1" />
-    <limit upper="0.785398" lower="-0.785398" effort="40" velocity="10.472" />
+    <limit upper="1.047198" lower="-1.047198" effort="40" velocity="10.472" />
   </joint>
   <joint name="leg_lf1_lf2" type="revolute">
     <origin xyz="0.0478195 0.224974 7.24871e-08" rpy="0 0 0" />
     <parent link="leg_lf_1_1" />
     <child link="leg_lf_2_1" />
     <axis xyz="0.978148 -0.207911 0" />
-    <limit upper="1.919862" lower="-1.919862" effort="166.2857" velocity="2.4435" />
+    <limit upper="1.483530" lower="-1.483530" effort="166.2857" velocity="2.4435" />
   </joint>
   <joint name="leg_lf2_lf3" type="revolute">
     <origin xyz="0.0457406 0.215193 0" rpy="0 0 0" />
     <parent link="leg_lf_2_1" />
     <child link="leg_lf_3_1" />
     <axis xyz="0.978148 -0.207911 0" />
-    <limit upper="1.919862" lower="-1.919862" effort="166.2857" velocity="2.4435" />
+    <limit upper="1.396263" lower="-1.396263" effort="166.2857" velocity="2.4435" />
   </joint>
   <joint name="leg_lf3_lf4" type="revolute">
     <origin xyz="0.0297314 0.139875 2.36164e-06" rpy="0 0 0" />
     <parent link="leg_lf_3_1" />
     <child link="leg_lf_4_1" />
     <axis xyz="-0.207911 -0.978148 0" />
-    <limit upper="3.141593" lower="-3.141593" effort="3" velocity="12.5664" />
+    <limit upper="1.745329" lower="-1.745329" effort="3" velocity="12.5664" />
   </joint>
   <joint name="leg_lf_wheel" type="continuous">
     <origin xyz="0.0235978 0.11102 1.23277e-06" rpy="0 0 0" />
@@ -661,21 +661,21 @@
     <parent link="leg_lr_1_1" />
     <child link="leg_lr_2_1" />
     <axis xyz="0.766044 0.642788 0" />
-    <limit upper="1.919862" lower="-1.919862" effort="166.2857" velocity="2.4435" />
+    <limit upper="1.483530" lower="-1.483530" effort="166.2857" velocity="2.4435" />
   </joint>
   <joint name="leg_lr2_lr3" type="revolute">
     <origin xyz="-0.141413 0.16853 0" rpy="0 0 0" />
     <parent link="leg_lr_2_1" />
     <child link="leg_lr_3_1" />
     <axis xyz="0.766044 0.642788 0" />
-    <limit upper="1.919862" lower="-1.919862" effort="166.2857" velocity="2.4435" />
+    <limit upper="1.396263" lower="-1.396263" effort="166.2857" velocity="2.4435" />
   </joint>
   <joint name="leg_lr3_lr4" type="revolute">
     <origin xyz="-0.0919188 0.109544 2.36164e-06" rpy="0 0 0" />
     <parent link="leg_lr_3_1" />
     <child link="leg_lr_4_1" />
     <axis xyz="0.642788 -0.766044 0" />
-    <limit upper="3.141593" lower="-3.141593" effort="3" velocity="12.5664" />
+    <limit upper="1.745329" lower="-1.745329" effort="3" velocity="12.5664" />
   </joint>
   <joint name="leg_lr_wheel" type="continuous">
     <origin xyz="-0.0729564 0.0869457 1.23277e-06" rpy="0 0 0" />
@@ -696,49 +696,49 @@
     <parent link="arm_r_1_1" />
     <child link="arm_r_2_1" />
     <axis xyz="-0.422619 -0.906307 0" />
-    <limit upper="1.919862" lower="-1.919862" effort="166.2857" velocity="2.4435" />
+    <limit upper="1.483530" lower="-1.483530" effort="166.2857" velocity="2.4435" />
   </joint>
   <joint name="arm_r2_r3" type="revolute">
     <origin xyz="0.199388 -0.092976 0" rpy="0 0 0" />
     <parent link="arm_r_2_1" />
     <child link="arm_r_3_1" />
     <axis xyz="-0.422619 -0.906307 0" />
-    <limit upper="1.919862" lower="-1.919862" effort="166.2857" velocity="2.4435" />
+    <limit upper="1.396263" lower="-1.396263" effort="166.2857" velocity="2.4435" />
   </joint>
   <joint name="arm_r3_gripper_r" type="revolute">
     <origin xyz="0.23564 -0.109881 0" rpy="0 0 0" />
     <parent link="arm_r_3_1" />
     <child link="gripper_r_1" />
     <axis xyz="-0.422619 -0.906307 0" />
-    <limit upper="1.919862" lower="-3.141593" effort="3" velocity="12.5664" />
+    <limit upper="2.094395" lower="-2.094395" effort="3" velocity="12.5664" />
   </joint>
   <joint name="base_leg_rf" type="revolute">
     <origin xyz="0.1 -0.341367 0" rpy="0 0 0" />
     <parent link="base_link" />
     <child link="leg_rf_1_1" />
     <axis xyz="0 0 1" />
-    <limit upper="0.785398" lower="-0.785398" effort="40" velocity="10.472" />
+    <limit upper="1.047198" lower="-1.047198" effort="40" velocity="10.472" />
   </joint>
   <joint name="leg_rf1_rf2" type="revolute">
     <origin xyz="0.0478195 -0.224974 7.24871e-08" rpy="0 0 0" />
     <parent link="leg_rf_1_1" />
     <child link="leg_rf_2_1" />
     <axis xyz="-0.978148 -0.207911 0" />
-    <limit upper="1.919862" lower="-1.919862" effort="166.2857" velocity="2.4435" />
+    <limit upper="1.483530" lower="-1.483530" effort="166.2857" velocity="2.4435" />
   </joint>
   <joint name="leg_rf2_rf3" type="revolute">
     <origin xyz="0.0457406 -0.215193 0" rpy="0 0 0" />
     <parent link="leg_rf_2_1" />
     <child link="leg_rf_3_1" />
     <axis xyz="-0.978148 -0.207911 0" />
-    <limit upper="1.919862" lower="-1.919862" effort="166.2857" velocity="2.4435" />
+    <limit upper="1.396263" lower="-1.396263" effort="166.2857" velocity="2.4435" />
   </joint>
   <joint name="leg_rf3_rf4" type="revolute">
     <origin xyz="0.0297314 -0.139875 2.36164e-06" rpy="0 0 0" />
     <parent link="leg_rf_3_1" />
     <child link="leg_rf_4_1" />
     <axis xyz="-0.207911 0.978148 0" />
-    <limit upper="3.141593" lower="-3.141593" effort="3" velocity="12.5664" />
+    <limit upper="1.745329" lower="-1.745329" effort="3" velocity="12.5664" />
   </joint>
   <joint name="leg_rf_wheel" type="continuous">
     <origin xyz="0.0235978 -0.11102 1.23277e-06" rpy="0 0 0" />
@@ -759,21 +759,21 @@
     <parent link="leg_rr_1_1" />
     <child link="leg_rr_2_1" />
     <axis xyz="-0.766044 0.642788 0" />
-    <limit upper="1.919862" lower="-1.919862" effort="166.2857" velocity="2.4435" />
+    <limit upper="1.483530" lower="-1.483530" effort="166.2857" velocity="2.4435" />
   </joint>
   <joint name="leg_rr2_rr3" type="revolute">
     <origin xyz="-0.141413 -0.16853 0" rpy="0 0 0" />
     <parent link="leg_rr_2_1" />
     <child link="leg_rr_3_1" />
     <axis xyz="-0.766044 0.642788 0" />
-    <limit upper="1.919862" lower="-1.919862" effort="166.2857" velocity="2.4435" />
+    <limit upper="1.396263" lower="-1.396263" effort="166.2857" velocity="2.4435" />
   </joint>
   <joint name="leg_rr3_rr4" type="revolute">
     <origin xyz="-0.0919188 -0.109544 2.36164e-06" rpy="0 0 0" />
     <parent link="leg_rr_3_1" />
     <child link="leg_rr_4_1" />
     <axis xyz="0.642788 0.766044 0" />
-    <limit upper="3.141593" lower="-3.141593" effort="3" velocity="12.5664" />
+    <limit upper="1.745329" lower="-1.745329" effort="3" velocity="12.5664" />
   </joint>
   <joint name="leg_rr_wheel" type="continuous">
     <origin xyz="-0.0729564 -0.0869457 1.23277e-06" rpy="0 0 0" />
